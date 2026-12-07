@@ -1,0 +1,17 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.optical-genius/sopi-mcp",
+  "title": "Sopi.fi Marketplace",
+  "description": "Official MCP server for Sopi.fi, Finland's second-hand marketplace. Search listings, estimate fair EUR prices, and create listing drafts via OAuth 2.1.",
+  "repository": {
+    "url": "https://github.com/optical-genius/sopi-mcp",
+    "source": "github"
+  },
+  "version": "1.0.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://sopi.fi/mcp"
+    }
+  ]
+}
